@@ -1,0 +1,13 @@
+Project's partners meet every other week on teleconference call. 
+
+Participants:
+* ORNL
+* Rutgers
+
+Time and location:
+* Biweekly: Tuesday 2:00 - 3:00 pm E 
+* https://bluejeans.com/294182369?src=calendarLink
+
+## Minutes and agendas
+
+* [Call-25-Sep-2018](https://github.com/) 
