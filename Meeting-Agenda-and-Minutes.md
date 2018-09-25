@@ -10,4 +10,4 @@ Time and location:
 
 ## Minutes and agendas
 
-* [Call-25-Sep-2018](https://github.com/) 
+* [Call-25-Sep-2018](https://github.com/radical-collaboration/hyperspace/wiki/25-Sep-2018) 
