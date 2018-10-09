@@ -1,4 +1,4 @@
-Project's partners meet every other week on teleconference call. 
+## Project's partners meet every other week on teleconference call. 
 
 Participants:
 * ORNL
@@ -11,3 +11,4 @@ Time and location:
 ## Minutes and agendas
 
 * [Call-25-Sep-2018](https://github.com/radical-collaboration/hyperspace/wiki/25-Sep-2018) 
+* [Call-09-Oct-2018](https://github.com/radical-collaboration/hyperspace/wiki/Oct-09-2018)
