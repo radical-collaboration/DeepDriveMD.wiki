@@ -10,5 +10,6 @@ Time and location:
 
 ## Minutes and agendas
 
-* [Call-25-Sep-2018](https://github.com/radical-collaboration/hyperspace/wiki/25-Sep-2018) 
+* [Call-17-Oct-2018](https://github.com/radical-collaboration/hyperspace/wiki/Oct-17-2018)
 * [Call-09-Oct-2018](https://github.com/radical-collaboration/hyperspace/wiki/Oct-09-2018)
+* [Call-25-Sep-2018](https://github.com/radical-collaboration/hyperspace/wiki/25-Sep-2018) 
